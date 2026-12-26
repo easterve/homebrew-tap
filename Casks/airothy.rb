@@ -2,8 +2,7 @@ cask "airothy" do
   version "1.1.1"
   sha256 "36e36ba8b76559b532e975890044243f79912ba6f091a76dcbfde408124b5daf"
 
-  url "https://github.com/easterve/airothy-releases/releases/download/v#{version}/Airothy-for-Mac-#{version}.dmg",
-      verified: "github.com/easterve/airothy-releases/"
+  url "https://github.com/easterve/airothy-releases/releases/download/v#{version}/Airothy-for-Mac-#{version}.dmg"
   name "Airothy"
   name "Airothy for Mac"
   desc "Use your iPhone or iPad as a wireless trackpad and keyboard for your Mac"
@@ -15,7 +14,7 @@ cask "airothy" do
   end
 
   auto_updates true
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "Airothy for Mac.app"
 
